@@ -8,4 +8,5 @@ uploads/*
 !uploads/.gitkeep
 static/generated/*
 !static/generated/.gitkeep
+README.Docker.md
 '@ | Set-Content .gitignore
