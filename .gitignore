@@ -1,0 +1,11 @@
+@'
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+uploads/*
+!uploads/.gitkeep
+static/generated/*
+!static/generated/.gitkeep
+'@ | Set-Content .gitignore

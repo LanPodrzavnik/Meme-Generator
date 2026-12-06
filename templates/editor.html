@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urejevalnik memov</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Ustvari svoj meme</h1>
+
+    <form action="/editor" method="POST" enctype="multipart/form-data">
+        <label>Izberi sliko:</label>
+        <input type="file" name="slika" accept="image/*" required>
+
+        <label>Zgornje besedilo:</label>
+        <input type="text" name="zgoraj" required>
+
+        <label>Spodnje besedilo:</label>
+        <input type="text" name="spodaj" required>
+
+        <button type="submit">Ustvari meme</button>
+    </form>
+
+    <a href="/">Nazaj na začetno stran</a>
+</body>
+</html>
